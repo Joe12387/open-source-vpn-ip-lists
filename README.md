@@ -4,7 +4,7 @@ Server / egress IP lists for major commercial VPN services — **one plain-text 
 
 Every list is built from **first-party data** published by the VPN provider itself — not from third-party scraping, flow analysis, or GeoIP guesswork. If an IP is in a list, the provider itself said "this is one of our servers."
 
-**Last updated:** 2026-12-06 · **Total IPs:** 14,675
+**Last updated:** 2026-12-07 · **Total IPs:** 14,238
 
 ## Lists
 
@@ -12,13 +12,13 @@ Every list is built from **first-party data** published by the VPN provider itse
 |---|---|---:|---:|
 | [airvpn.txt](airvpn.txt) | AirVPN | 1,000 | 1,000 |
 | [ivpn.txt](ivpn.txt) | IVPN | 267 | — |
-| [mullvad.txt](mullvad.txt) | Mullvad | 569 | 559 |
-| [nordvpn.txt](nordvpn.txt) | NordVPN | 6,805 | — |
+| [mullvad.txt](mullvad.txt) | Mullvad | 574 | 564 |
+| [nordvpn.txt](nordvpn.txt) | NordVPN | 6,811 | — |
 | [ovpn.txt](ovpn.txt) | OVPN.com | 96 | — |
-| [pia.txt](pia.txt) | Private Internet Access | 1,615 | — |
+| [pia.txt](pia.txt) | Private Internet Access | 1,159 | — |
 | [protonvpn.txt](protonvpn.txt) | ProtonVPN | 1,380 | — |
 | [riseupvpn.txt](riseupvpn.txt) | RiseupVPN | 16 | — |
-| [surfshark.txt](surfshark.txt) | Surfshark | 279 | — |
+| [surfshark.txt](surfshark.txt) | Surfshark | 282 | — |
 | [windscribe.txt](windscribe.txt) | Windscribe | 1,089 | — |
 
 ## Format
