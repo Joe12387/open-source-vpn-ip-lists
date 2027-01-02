@@ -4,7 +4,7 @@ Server / egress IP lists for major commercial VPN services — **one plain-text 
 
 Every list is built from **first-party data** published by the VPN provider itself — not from third-party scraping, flow analysis, or GeoIP guesswork. If an IP is in a list, the provider itself said "this is one of our servers."
 
-**Last updated:** 2027-01-01 · **Total IPs:** 14,532
+**Last updated:** 2027-01-02 · **Total IPs:** 14,564
 
 ## Lists
 
@@ -13,9 +13,9 @@ Every list is built from **first-party data** published by the VPN provider itse
 | [airvpn.txt](airvpn.txt) | AirVPN | 1,012 | 1,012 |
 | [ivpn.txt](ivpn.txt) | IVPN | 264 | — |
 | [mullvad.txt](mullvad.txt) | Mullvad | 569 | 560 |
-| [nordvpn.txt](nordvpn.txt) | NordVPN | 6,665 | — |
+| [nordvpn.txt](nordvpn.txt) | NordVPN | 6,663 | — |
 | [ovpn.txt](ovpn.txt) | OVPN.com | 96 | — |
-| [pia.txt](pia.txt) | Private Internet Access | 1,595 | — |
+| [pia.txt](pia.txt) | Private Internet Access | 1,629 | — |
 | [protonvpn.txt](protonvpn.txt) | ProtonVPN | 1,380 | — |
 | [riseupvpn.txt](riseupvpn.txt) | RiseupVPN | 16 | — |
 | [surfshark.txt](surfshark.txt) | Surfshark | 283 | — |
